@@ -28,4 +28,4 @@ This repository is a safeguard. With it, the site can be rebuilt and corrected w
 
 The documents are the African Commission's. This repository keeps their text for preservation and to support the index; it adds no rights over them. The index, the corrections and the other files made for this project are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Made by Daniele D'Esposito, November 2026, in support of the African Commission, and offered to the ACHPR along with African Standards. Contact: daniel.desposito@gmail.com
+Made by Daniel D'Esposito, November 2026, in support of the African Commission, and offered to the ACHPR along with African Standards. Contact: daniel.desposito@gmail.com
