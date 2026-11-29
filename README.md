@@ -22,7 +22,7 @@ This repository is a safeguard. With it, the site can be rebuilt and corrected w
 
 ## Text status
 
-`full`: the PDF was read to its last page. (On 30 November 2026 the 180 decisions on communications marked `partial` were read again: all were already complete and are now marked `full`. Seven decisions with a longer or missing text are listed in `pending_texts.csv`.) `partial`: only part could be read. `missing` or `none`: there is no PDF, or it could not be read; the file then holds only the web page text. Scanned PDFs went through text recognition and may contain occasional misread words or figures.
+`full`: the PDF was read to its last page. (On 30 November 2026 the 180 decisions on communications marked `partial` were read again: all were already complete and are now marked `full`. The decision on 588/15 was added; see `text_status_recheck` in `corrections.json`.) `partial`: only part could be read. `missing` or `none`: there is no PDF, or it could not be read; the file then holds only the web page text. Scanned PDFs went through text recognition and may contain occasional misread words or figures.
 
 ## Rights
 
