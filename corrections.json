@@ -526,5 +526,15 @@
    "year_shown": 2014,
    "basis": "resolution number"
   }
- ]
+ ],
+ "text_status_recheck": {
+  "date": "2026-11-30",
+  "what": "The 180 decisions on communications marked 'partial' were read again in full (Apify memo23/pdf-text-extractor). Every PDF was read to its last page and the text length matched the stored text exactly, so the texts were already complete; only the page-read count had not been recorded. Status changed to 'full'.",
+  "count": 180,
+  "longer_versions_found": "Six decisions have a longer PDF in the ACHPR Digital Library (Uwazi) than on achpr.au.int, and the decision on Communication 588/15 had no text. Their texts are listed in pending_texts.csv until they are added.",
+  "no_pdf_found": [
+   "Crawford Lindsay von Abo v. the Republic of Zimbabwe - 477/14",
+   "Communication 780/22: Chapter One Foundation and Young Women in Action v. The Republic of Zambia (merits)"
+  ]
+ }
 }
