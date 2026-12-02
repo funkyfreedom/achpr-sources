@@ -28,4 +28,13 @@ This repository is a safeguard. With it, the site can be rebuilt and corrected w
 
 The documents are the African Commission's. This repository keeps their text for preservation and to support the index; it adds no rights over them. The index, the corrections and the other files made for this project are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-Made by Daniel D'Esposito, November 2026, in support of the African Commission, and offered to the ACHPR along with African Standards. Contact: daniel.desposito@gmail.com
+Made by Daniel D'Esposito, November 2026, in support of the African Commission, and offered to the ACHPR along with African Standards. Corrections and questions: https://africanstandards.org/contact/
+
+## Licence and sister repositories
+
+Our tables, checks, corrections and scripts are dedicated to the public domain (CC0, see LICENSE). The documents themselves remain the African Commission's.
+
+Sister projects, also public record:
+- [africanstandards](https://github.com/funkyfreedom/africanstandards): the site built from these sources, africanstandards.org
+- [interamerican-sources](https://github.com/funkyfreedom/interamerican-sources): the Inter-American sources and the Africamericas site, africamericas.org
+- [unsc](https://github.com/funkyfreedom/unsc) and [unsc-sources](https://github.com/funkyfreedom/unsc-sources): Security Council Record, securitycouncilrecord.org
