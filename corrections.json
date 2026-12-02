@@ -541,5 +541,11 @@
    "39/90_8AR links to the Digital Library record of 39/90_10AR",
    "97/93_7AR links to the Digital Library record of 97/93_14AR"
   ]
+ },
+ "text_status_recheck_2": {
+  "date": "2026-12-02",
+  "what": "The remaining 196 records marked 'partial' (activity reports, agendas, statements, press releases and others) were read again in full from their 194 PDFs on achpr.au.int with the same reader (Apify memo23/pdf-text-extractor, run Zw19FZ1vNrberIUtq), with text recognition for scanned pages. Every PDF was read to its last page. For the 19 largest, the new text length matched the stored PDF text exactly; the texts were already complete and only the page-read count had not been recorded. Status changed to 'full' for 195 records.",
+  "count": 195,
+  "still_partial": "Concluding Observations, The Gambia, 2nd report (1994-2018): a 26-page scanned PDF from which neither the original reading nor text recognition recovered any text beyond the web page."
  }
 }

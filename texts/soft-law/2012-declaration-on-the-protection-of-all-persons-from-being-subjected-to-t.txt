@@ -7,7 +7,7 @@ Sessions:
 Page: https://achpr.au.int/en/node/863
 PDF read: https://achpr.au.int/sites/default/files/files/2021-08/declarationontheprotectionfrombeingsubjectedtotorture.pdf
 Other files: 
-Text status: partial
+Text status: full
 Record number: 450
 ------------------------------------------------------------------------
 Adopted by General Assembly resolution 3452 (XXX) of 9 December 1975 Article 1 1. For the purpose of this Declaration, torture means any act by which severe pain or suffering, whether physical or mental, is intentionally inflicted by or at the instigation of a public official on a person for such purposes as obtaining from him or a third person information or confession, punishing him for an act he has committed or is suspected of having committed, or intimidating him or other persons. It does not include pain or suffering arising only from, inherent in or incidental to, lawful sanctions to the extent consistent with the Standard Minimum Rules for the Treatment of Prisoners. 2. Torture constitutes an aggravated and deliberate form of cruel, inhuman or degrading treatment or punishment.
