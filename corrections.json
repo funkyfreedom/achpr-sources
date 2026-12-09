@@ -550,7 +550,7 @@
  },
  "page_address_recheck": {
   "date": "2026-12-09",
-  "note": "77 addresses on achpr.au.int were each given to two records with the same or a similar title. Each record was checked against the live page (title, date and, where the record has web text, the text itself). 61 records pointed to their namesake and now carry their own address. 15 could not be settled by this check and keep the shared address for now.",
+  "note": "77 addresses on achpr.au.int were each given to two records with the same or a similar title. Each record was checked against the live page (title, date and, where the record has web text, the text itself). 69 records pointed to a namesake and now carry their own address (two of them shared no address with another record and were found because their text did not match the page). 9 records are a second entry for a page the Commission lists once: the address is right and is shared on purpose. Afterwards every record's page on achpr.au.int (4,131 pages) was read and its title and date compared with the record: all agree, apart from dates corrected by hand and listed elsewhere in this file. One intersession report (record 1113) keeps its address although the page now shows far less text than in November 2026.",
   "corrected": [
    {
     "record": "123",
@@ -1039,21 +1039,73 @@
     "was": "https://achpr.au.int/en/news/press-releases/2026-09-28/statement-african-commission-human-and-peoples-rights-occasion",
     "now": "https://achpr.au.int/en/news/press-releases/2025-09-28/statement-african-commission-human-and-peoples-rights-occasion",
     "evidence": "the page at the new address carries this record's own text"
-   }
-  ],
-  "unsettled": [
+   },
    {
     "record": "252",
     "title": "Opening Statement by the Chairperson of the African Commission on Human and Peoples’ Rights, Hon. Soyata Maiga",
     "date": "2018-04-27",
-    "address": "https://achpr.au.int/en/news/statements/2019-04-24/opening-statement-chairperson-african-commission-human"
+    "was": "https://achpr.au.int/en/news/statements/2019-04-24/opening-statement-chairperson-african-commission-human",
+    "now": "https://achpr.au.int/en/news/statements/2018-04-27/opening-statement-chairperson-african-commission",
+    "evidence": "the page at the new address has this title and date"
    },
    {
     "record": "262",
     "title": "Opening Statement, Hon. Solomon Ayele Dersso, Chairperson of the African Commission on Human and Peoples’ Rights",
     "date": "2020-07-22",
-    "address": "https://achpr.au.int/en/news/statements/2021-11-19/opening-statement-hon-solomon-ayele-dersso-chairperson-african-commiss"
+    "was": "https://achpr.au.int/en/news/statements/2021-11-19/opening-statement-hon-solomon-ayele-dersso-chairperson-african-commiss",
+    "now": "https://achpr.au.int/en/news/statements/2020-07-22/opening-statement-hon-solomon-ayele-dersso-chairperson-african",
+    "evidence": "the page at the new address has this title and date"
    },
+   {
+    "record": "1022",
+    "title": "Working Group on the Rights of Older Persons and People with Disabilities in Africa - 45OS",
+    "date": "2009-05-13",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/working-group-rights-older-persons-and-people-disabilities-23",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/working-group-rights-older-persons-and-people-disabilities-20",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1131",
+    "title": "Working Group on Indigenous Populations/Communities in Africa - 50OS",
+    "date": "2011-10-24",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/working-group-indigenous-populationscommunities-africa-50os-0",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/working-group-indigenous-populationscommunities-africa-50os",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1150",
+    "title": "Reine Alapini-Gansou / Special Rapporteur on Human Rights Defenders in Africa",
+    "date": "2022-05-17",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-special-rapporteur-human-rights-defenders-0",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-special-rapporteur-human-rights-defenders-africa",
+    "evidence": "the page at the new address has this title and date"
+   },
+   {
+    "record": "1644",
+    "title": "Concluding Observations and Recommendations - Mozambique: Initial and Combined Periodic Reports, 1999-2010",
+    "date": "1995-03-22",
+    "was": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-mozambique-initial-and-0",
+    "now": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-mozambique-initial-and-combined",
+    "evidence": "the page at the new address has this title and date"
+   },
+   {
+    "record": "1650",
+    "title": "Concluding Observations and Recommendations - Gabon: Initial and Combined Periodic Reports, 1986-2012",
+    "date": "1994-04-27",
+    "was": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-gabon-initial-and-combined",
+    "now": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-gabon-initial-and-combined-pe",
+    "evidence": "the page at the new address has this title and date"
+   },
+   {
+    "record": "3397",
+    "title": "Press release on the Human Rights situation in the Republic of Sudan",
+    "date": "2024-06-07",
+    "was": "https://achpr.au.int/en/news/press-releases/2025-01-17/press-release-human-rights-situation-republic-sudan",
+    "now": "https://achpr.au.int/en/news/press-releases/2024-06-07/human-rights-situation-republic-sudan",
+    "evidence": "the page at the new address carries this record's own text"
+   }
+  ],
+  "one_page_listed_twice": [
    {
     "record": "424",
     "title": "State Reporting Guidelines and Principles on Articles 21 And 24 of the African Charter relating to Extractive Industries, Human Rights and the Environment",
@@ -1097,34 +1149,10 @@
     "address": "https://achpr.au.int/en/documents/2017-05-22/draft-protocol-african-charter-nationality-and-eradication-statelessness"
    },
    {
-    "record": "1150",
-    "title": "Reine Alapini-Gansou / Special Rapporteur on Human Rights Defenders in Africa",
-    "date": "2022-05-17",
-    "address": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-special-rapporteur-human-rights-defenders-0"
-   },
-   {
-    "record": "1644",
-    "title": "Concluding Observations and Recommendations - Mozambique: Initial and Combined Periodic Reports, 1999-2010",
-    "date": "1995-03-22",
-    "address": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-mozambique-initial-and-0"
-   },
-   {
-    "record": "1650",
-    "title": "Concluding Observations and Recommendations - Gabon: Initial and Combined Periodic Reports, 1986-2012",
-    "date": "1994-04-27",
-    "address": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-gabon-initial-and-combined"
-   },
-   {
     "record": "3150",
     "title": "Guidelines on adhering to human and peoples’ rights under the African Charter in the context of states of emergency or disaster",
     "date": "2023-05-15",
     "address": "https://achpr.au.int/en/documents/2023-05-11/guidelines-adhering-human-and-peoples-rights-under-african-charter"
-   },
-   {
-    "record": "3397",
-    "title": "Press release on the Human Rights situation in the Republic of Sudan",
-    "date": "2024-06-07",
-    "address": "https://achpr.au.int/en/news/press-releases/2025-01-17/press-release-human-rights-situation-republic-sudan"
    },
    {
     "record": "3434",
