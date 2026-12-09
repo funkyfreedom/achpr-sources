@@ -547,5 +547,591 @@
   "what": "The remaining 196 records marked 'partial' (activity reports, agendas, statements, press releases and others) were read again in full from their 194 PDFs on achpr.au.int with the same reader (Apify memo23/pdf-text-extractor, run Zw19FZ1vNrberIUtq), with text recognition for scanned pages. Every PDF was read to its last page. For the 19 largest, the new text length matched the stored PDF text exactly; the texts were already complete and only the page-read count had not been recorded. Status changed to 'full' for 195 records.",
   "count": 195,
   "still_partial": "Concluding Observations, The Gambia, 2nd report (1994-2018): a 26-page scanned PDF from which neither the original reading nor text recognition recovered any text beyond the web page."
+ },
+ "page_address_recheck": {
+  "date": "2026-12-09",
+  "note": "77 addresses on achpr.au.int were each given to two records with the same or a similar title. Each record was checked against the live page (title, date and, where the record has web text, the text itself). 61 records pointed to their namesake and now carry their own address. 15 could not be settled by this check and keep the shared address for now.",
+  "corrected": [
+   {
+    "record": "123",
+    "title": "Statement by the Special Rapporteur on the Rights of Women in Africa on the Occasion of the \"International Women's Day\"",
+    "date": "2019-03-08",
+    "was": "https://achpr.au.int/en/news/press-releases/2024-03-08/statement-special-rapporteur-rights-women-africa-occa",
+    "now": "https://achpr.au.int/en/news/press-releases/2019-03-08/statement-special-rapporteur-rights-women-africa",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "238",
+    "title": "Musa Ngary Bitaye / Commissioner",
+    "date": "2006-11-15",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/musa-ngary-bitaye-commissioner-2",
+    "now": "https://achpr.au.int/en/node/598",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "254",
+    "title": "Opening Statement By The Network Of National Human Rights Institutions",
+    "date": "2018-04-27",
+    "was": "https://achpr.au.int/en/news/statements/2019-04-24/opening-statement-network-national-human-rights-institutions",
+    "now": "https://achpr.au.int/en/news/statements/2018-04-27/opening-statement-network-national-human-rights-institutions",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "258",
+    "title": "Closing speech by the Chairperson of the African Commission on Human and Peoples' Rights",
+    "date": "2019-05-14",
+    "was": "https://achpr.au.int/en/news/speeches/2019-11-12/closing-speech-chairperson-african-commission-human-and-peoples",
+    "now": "https://achpr.au.int/en/news/statements/2019-05-14/closing-speech-chairperson-african-commission-human-and-peoples",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "269",
+    "title": "Hon. Justice Sylvain Oré, President of the African Court",
+    "date": "2020-11-13",
+    "was": "https://achpr.au.int/en/news/statements/2021-04-16/hon-justice-sylvain-ore-president-african-court",
+    "now": "https://achpr.au.int/en/news/statements/2020-11-13/hon-justice-sylvain-ore-president-african-court",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "385",
+    "title": "Statement on Letter of Urgent Appeal to the Federal Republic of Nigeria",
+    "date": "2020-12-01",
+    "was": "https://achpr.au.int/en/news/press-releases/2021-06-11/statement-letter-urgent-appeal-federal-republic-nigeria",
+    "now": "https://achpr.au.int/en/news/press-releases/2020-12-01/statement-letter-urgent-appeal-federal-republic-nigeria",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "408",
+    "title": "STATEMENT ON THE OCCASION OF THE INTERNATIONAL DAY IN SUPPORT OF VICTIMS OF TORTURE",
+    "date": "2021-06-26",
+    "was": "https://achpr.au.int/en/news/press-releases/2023-06-26/statement-occasion-international-day-support-victims-torture",
+    "now": "https://achpr.au.int/en/news/press-releases/2021-06-26/statement-occasion-international-day-support-victims-tort",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "414",
+    "title": "Press statement on human rights situation in the Kingdom of eSwatini",
+    "date": "2021-07-17",
+    "was": "https://achpr.au.int/en/news/press-releases/2021-10-25/press-statement-human-rights-situation-kingdom-eswatini",
+    "now": "https://achpr.au.int/en/news/press-releases/2021-07-17/press-statement-human-rights-situation-kingdom-eswatini",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "505",
+    "title": "Call for Applications for Membership of the Committee for the Prevention of Torture in Africa",
+    "date": "2022-06-13",
+    "was": "https://achpr.au.int/en/news/press-releases/2024-07-17/membership-committee-prevention-torture",
+    "now": "https://achpr.au.int/en/news/announcements/2022-06-13/call-applications-membership-committee-prevention-tort",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "520",
+    "title": "CALL FOR APPLICATIONS FOR THE NOMINATION OF EXPERT MEMBERS OF THE WORKING GROUP ON ECONOMIC, SOCIAL AND CULTURAL RIGHTS IN AFRICA",
+    "date": "2022-08-01",
+    "was": "https://achpr.au.int/en/news/statements/2014-06-05/call-applications-nomination-expert-members-working-group",
+    "now": "https://achpr.au.int/en/news/announcements/2022-08-01/call-applications-nomination-expert-members-working-group",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "654",
+    "title": "Statement Of The Working Group On The Rights Of Older Persons And Persons With Disabilities In Africa Of The African Commission On Human And Peoples’ Rights.",
+    "date": "2015-12-03",
+    "was": "https://achpr.au.int/en/news/statements/2016-10-03/statement-working-group-rights-older-persons-and-persons-d",
+    "now": "https://achpr.au.int/en/news/statements/2015-12-03/statement-working-group-rights-older-persons-and-persons-d",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "664",
+    "title": "Statement Of The Working Group On The Rights Of Older Persons And Persons With Disabilities In Africa Of The African Commission On Human And Peoples’ Rights, On The Occasion",
+    "date": "2015-10-01",
+    "was": "https://achpr.au.int/en/news/statements/2016-01-04/statement-working-group-rights-older-persons-and-persons-d",
+    "now": "https://achpr.au.int/en/news/statements/2015-10-01/statement-working-group-rights-older-persons-and-persons-d",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "709",
+    "title": "Joint Letter of Appeal to the Federal Democratic Republic of Ethiopia",
+    "date": "2016-10-02",
+    "was": "https://achpr.au.int/en/news/messages/2016-08-23/joint-letter-appeal-federal-democratic-republic-ethiopia",
+    "now": "https://achpr.au.int/en/news/statements/2016-10-03/joint-letter-appeal-federal-democratic-republic-ethiopia",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "926",
+    "title": "Press Release on the Human Rights Situation in The Gambia",
+    "date": "2009-10-14",
+    "was": "https://achpr.au.int/en/news/press-releases/2009-10-22/press-release-human-rights-situation-gambia",
+    "now": "https://achpr.au.int/en/news/press-releases/2009-10-14/press-release-human-rights-situation-gambia",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "932",
+    "title": "Statement from the Special Rapporteur on the Rights of Women in Africa on the Occasion of",
+    "date": "2009-07-31",
+    "was": "https://achpr.au.int/en/news/press-releases/2013-08-03/statement-special-rapporteur-rights-women-africa-oc",
+    "now": "https://achpr.au.int/en/news/press-releases/2009-07-31/statement-special-rapporteur-rights-women-africa-oc",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "960",
+    "title": "Press Release on the Meeting of the Working Group on the Death Penalty in Africa",
+    "date": "2010-10-20",
+    "was": "https://achpr.au.int/en/news/press-releases/2012-08-13/press-release-meeting-working-group-death-penalty-africa",
+    "now": "https://achpr.au.int/en/news/press-releases/2010-10-20/press-release-meeting-working-group-death-penalty-africa",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "999",
+    "title": "Reine Alapini-Gansou / Human Rights Defenders",
+    "date": "2008-05-01",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-human-rights-defenders-0",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-human-rights-defenders",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1015",
+    "title": "Zainabo Sylvie Kayitesi / Commissioner",
+    "date": "2009-05-13",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/zainabo-sylvie-kayitesi-commissioner-0",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/zainabo-sylvie-kayitesi-commissioner",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1026",
+    "title": "Reine Alapini-Gansou / Commissioner",
+    "date": "2009-05-13",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-commissioner-1",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-commissioner",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1028",
+    "title": "Musa Ngary Bitaye / WG Indigenous Populations/Communities",
+    "date": "2009-11-11",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/musa-ngary-bitaye-wg-indigenous-populationscommunities-0",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/musa-ngary-bitaye-wg-indigenous-populationscommunities",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1064",
+    "title": "Press Release on the Promotion Mission to the Kingdom of Lesotho",
+    "date": "2012-08-22",
+    "was": "https://achpr.au.int/en/news/press-releases/2024-01-29/press-release-promotion-mission-kingdom-lesotho",
+    "now": "https://achpr.au.int/en/news/press-releases/2012-08-22/press-release-promotion-mission-kingdom-lesotho",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1079",
+    "title": "Press release on the human rights situation in Senegal",
+    "date": "2012-02-22",
+    "was": "https://achpr.au.int/en/news/press-releases/2023-06-07/press-release-human-rights-situation-senegal",
+    "now": "https://achpr.au.int/en/news/press-releases/2012-02-22/press-release-human-rights-situation-senegal",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1105",
+    "title": "Working Group on Death Penalty, Extra-Judicial, Summary or Arbitrary Killings and Enforced Disappearances in Africa - 49OS",
+    "date": "2011-04-28",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/working-group-death-penalty-extra-judicial-summary-or-arbitrary-24",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/working-group-death-penalty-extra-judicial-summary-or-arbitrary-16",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1136",
+    "title": "Special Rapporteur on Freedom of Expression and Access to Information in Africa - 51OS",
+    "date": "2012-05-08",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/pansy-tlakula-special-rapporteur-freedom-expression-and-access-info",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/special-rapporteur-freedom-expression-and-access-information-africa-7",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1140",
+    "title": "Dupe Atoki / Commissioner",
+    "date": "2012-05-08",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/dupe-atoki-commissioner-1",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/dupe-atoki-commissioner",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1147",
+    "title": "Bechir Khalfallah / Commissioner",
+    "date": "2012-05-17",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/bechir-khalfallah-commissioner-1",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/bechir-khalfallah-commissioner",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1208",
+    "title": "World Press Freedom Day",
+    "date": "2013-05-03",
+    "was": "https://achpr.au.int/en/news/press-releases/2025-05-03/world-press-freedom-day",
+    "now": "https://achpr.au.int/en/news/press-releases/2013-05-03/world-press-freedom-day",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1315",
+    "title": "Working Group on Death Penalty, Extra-Judicial, Summary or Arbitrary Killings and Enforced Disappearances in Africa - 58OS",
+    "date": "2013-04-29",
+    "was": "https://achpr.au.int/en/intersession-activity-reports/working-group-death-penalty-extra-judicial-summary-or-arbitrary-23",
+    "now": "https://achpr.au.int/en/intersession-activity-reports/working-group-death-penalty-extra-judicial-summary-or-arbitrary-7",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1404",
+    "title": "Press Statement of the African Commission on Human and Peoples’ Rights on the Human Rights Situation in the Federal Democratic Republic of Ethiopia",
+    "date": "2016-09-02",
+    "was": "https://achpr.au.int/en/news/press-releases/2022-08-07/press-statement-african-commission-human-and-peoples-rights-hu",
+    "now": "https://achpr.au.int/en/news/press-releases/2016-09-02/press-statement-african-commission-human-and-peoples-rights-hu",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1497",
+    "title": "Press Statement at the Conclusion of the Promotion Mission of the African Commission on Human and Peoples’ Rights to the Republic of South Africa",
+    "date": "2018-09-09",
+    "was": "https://achpr.au.int/en/news/press-releases/2026-10-04/press-statement-conclusion-promotion-mission-african-commis",
+    "now": "https://achpr.au.int/en/news/press-releases/2018-09-10/press-statement-conclusion-promotion-mission-african-commis",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "1736",
+    "title": "information-for-participants",
+    "date": "2011-07-17",
+    "was": "https://achpr.au.int/en/news/information/2017-09-30/information-participants",
+    "now": "https://achpr.au.int/en/news/information/2011-07-18/information-participants",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1737",
+    "title": "Invitation to NHRIs",
+    "date": "2011-07-17",
+    "was": "https://achpr.au.int/en/news/information/2011-08-11/invitation-nhris",
+    "now": "https://achpr.au.int/en/news/information/2011-07-18/invitation-nhris",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1740",
+    "title": "Invitation to State Parties",
+    "date": "2011-07-17",
+    "was": "https://achpr.au.int/en/news/information/2011-08-11/invitation-state-parties",
+    "now": "https://achpr.au.int/en/news/information/2011-07-18/invitation-state-parties",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1745",
+    "title": "Invitation to NGOs",
+    "date": "2011-07-17",
+    "was": "https://achpr.au.int/en/news/information/2011-11-08/invitation-ngos",
+    "now": "https://achpr.au.int/en/news/information/2011-07-18/invitation-ngos",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1748",
+    "title": "Preliminary Registration Form for State Parties",
+    "date": "2011-07-18",
+    "was": "https://achpr.au.int/en/news/information/2016-09-15/preliminary-registration-form-state-parties",
+    "now": "https://achpr.au.int/en/news/information/2011-07-18/preliminary-registration-form-state-parties",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1768",
+    "title": "List of Participants",
+    "date": "2011-07-19",
+    "was": "https://achpr.au.int/en/news/list-participants/2012-05-08/list-participants",
+    "now": "https://achpr.au.int/en/news/list-participants/2011-07-19/list-participants",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1871",
+    "title": "Preliminary Registration Form for NHRIs & NGOs",
+    "date": "2011-08-11",
+    "was": "https://achpr.au.int/en/news/information/2013-03-12/preliminary-registration-form-nhris-ngos",
+    "now": "https://achpr.au.int/en/news/information/2011-08-11/preliminary-registration-form-nhris-ngos",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1889",
+    "title": "Invitation and Preliminary Registration Form for State Parties",
+    "date": "2012-07-13",
+    "was": "https://achpr.au.int/en/news/information/2016-03-12/invitation-and-preliminary-registration-form-state-parties",
+    "now": "https://achpr.au.int/en/news/information/2012-07-13/invitation-and-preliminary-registration-form-state-parties",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1893",
+    "title": "Invitation for NHRIs",
+    "date": "2012-07-13",
+    "was": "https://achpr.au.int/en/news/information/2017-09-21/invitation-nhris",
+    "now": "https://achpr.au.int/en/news/information/2012-07-13/invitation-nhris",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1901",
+    "title": "Invitation for NGOs",
+    "date": "2012-07-13",
+    "was": "https://achpr.au.int/en/news/information/2017-04-10/invitation-ngos",
+    "now": "https://achpr.au.int/en/news/information/2012-07-13/invitation-ngos",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1906",
+    "title": "Chad:Promotion Mission, 2013",
+    "date": "2014-01-14",
+    "was": "https://achpr.au.int/en/mission-reports/chadpromotion-mission-2013-0",
+    "now": "https://achpr.au.int/en/mission-reports/chadpromotion-mission-2013",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1914",
+    "title": "Opening Ceremony Programme",
+    "date": "2012-09-04",
+    "was": "https://achpr.au.int/en/events/2017-05-08/opening-ceremony-programme",
+    "now": "https://achpr.au.int/en/events/2012-09-04/opening-ceremony-programme",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1965",
+    "title": "Invitation for State Parties",
+    "date": "2014-03-03",
+    "was": "https://achpr.au.int/en/news/information/2016-03-09/invitation-state-parties",
+    "now": "https://achpr.au.int/en/news/information/2014-03-04/invitation-state-parties",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1968",
+    "title": "Preliminary Registration Form",
+    "date": "2014-02-26",
+    "was": "https://achpr.au.int/en/news/information/2017-09-21/preliminary-registration-form",
+    "now": "https://achpr.au.int/en/news/information/2014-02-27/preliminary-registration-form",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "1981",
+    "title": "Preliminary Registration Form for NGOs and NHRIs",
+    "date": "2014-08-12",
+    "was": "https://achpr.au.int/en/news/information/2016-09-21/preliminary-registration-form-ngos-and-nhris",
+    "now": "https://achpr.au.int/en/news/information/2014-08-12/preliminary-registration-form-ngos-and-nhris",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "2776",
+    "title": "Final Communiqué of the 73rd Ordinary Session of the African Commission on Human and Peoples’ Rights",
+    "date": "2022-11-18",
+    "was": "https://achpr.au.int/en/documents/2022-11-21/final-communique-73rd-ordinary-session-african-commission-human",
+    "now": "https://achpr.au.int/en/news/final-communiques/2022-11-18/final-communique-73rd-ordinary-session-african-commission-human",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "2840",
+    "title": "Opening Statement on behalf of Participants of the Forum of NGOs, by Hon. Hannah Foster",
+    "date": "2011-08-03",
+    "was": "https://achpr.au.int/en/news/statements/2011-08-05/opening-statement-behalf-participants-forum-ngos-hon-hannah",
+    "now": "https://achpr.au.int/en/news/statements/2011-08-03/opening-statement-behalf-participants-forum-ngos-hon-hannah",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "2866",
+    "title": "Chairperson of the African Commission, Hon. Commissioner Dupe Atoki delivering the opening speech",
+    "date": "2012-05-08",
+    "was": "https://achpr.au.int/en/news/speeches/2012-10-09/chairperson-african-commission-hon-commissioner-dupe-atoki-delivering-t",
+    "now": "https://achpr.au.int/en/news/speeches/2012-05-08/chairperson-african-commission-hon-commissioner-dupe-atoki-delivering-t",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "2868",
+    "title": "Chairperson of the African Commission, Hon. Commissioner Dupe Atoki delivering the closing speech",
+    "date": "2011-11-05",
+    "was": "https://achpr.au.int/en/news/speeches/2012-05-11/chairperson-african-commission-hon-commissioner-dupe-atoki-delivering-t",
+    "now": "https://achpr.au.int/en/news/speeches/2011-11-05/chairperson-african-commission-hon-commissioner-dupe-atoki-delivering-t",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "2895",
+    "title": "Opening Statement by the Chairperson of the African Commission on Human and Peoples’ Rights, Honourable Kayitesi Zainabo Sylvie",
+    "date": "2014-04-28",
+    "was": "https://achpr.au.int/en/news/statements/2014-05-04/opening-statement-chairperson-african-commission-human-and-peo",
+    "now": "https://achpr.au.int/en/news/statements/2014-04-28/opening-statement-chairperson-african-commission-human-and-peo",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "2917",
+    "title": "Opening Statement On Behalf Of Paticipants Of The Forum Of NGOs, Mrs. Hannah Forster, Chairperson of the NGO Steering Committee",
+    "date": "2016-10-27",
+    "was": "https://achpr.au.int/en/news/statements/2017-11-04/opening-statement-behalf-paticipants-forum-ngos-mrs-hannah",
+    "now": "https://achpr.au.int/en/news/statements/2016-10-27/opening-statement-behalf-paticipants-forum-ngos-mrs-hannah",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "2921",
+    "title": "Opening Statement by the Chairperson of the African Commission on Human and Peoples’ Rights, Hon. Pansy Tlakula",
+    "date": "2016-10-27",
+    "was": "https://achpr.au.int/en/news/statements/2017-11-04/opening-statement-chairperson-african-commission-human-and-peo",
+    "now": "https://achpr.au.int/en/news/statements/2016-10-27/opening-statement-chairperson-african-commission-human-and-peo",
+    "evidence": "the page at the new address has this title and date; the record has no text to compare"
+   },
+   {
+    "record": "2946",
+    "title": "Statement by the Special Rapporteur on the Rights of Women in Africa on the Occasion of the \"International Day for the Elimination of Violence Against Women\"",
+    "date": "2022-11-25",
+    "was": "https://achpr.au.int/en/news/press-releases/2023-11-25/occasion-international-day-elimination-violence-against-women",
+    "now": "https://achpr.au.int/en/news/press-releases/2022-11-25/statement-special-rapporteur-rights-women-africa-elimination",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3008",
+    "title": "Press Release: Regional Seminar on Freedom of Expression and Access to Information for Lusophone Africa, 1 to 3 February 2023, Johannesburg, South Africa",
+    "date": "2023-02-01",
+    "was": "https://achpr.au.int/en/news/press-releases/2023-02-03/press-release-regional-seminar-freedom-expression-access-information",
+    "now": "https://achpr.au.int/en/news/press-releases/2023-02-01/press-release-regional-seminar-freedom-expression-access-information",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3164",
+    "title": "PRESS RELEASE: Webinar on Popularization of Soft Laws under the mandate of the Special Rapporteur on the Rights of Women in Africa of the African Commission on Human and Peoples’ Rights 6 to 7 June 2023 (Virtual)",
+    "date": "2023-05-31",
+    "was": "https://achpr.au.int/en/news/press-releases/2023-06-10/press-release-webinar-popularization-soft-laws-under-mandate",
+    "now": "https://achpr.au.int/en/news/press-releases/2023-05-31/press-release-webinar-popularization-soft-laws-under-mandate",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3289",
+    "title": "STATEMENT ON JOINT LETTER OF URGENT APPEAL TO THE REPUBLIC OF THE SUDAN",
+    "date": "2023-12-31",
+    "was": "https://achpr.au.int/en/news/press-releases/2024-03-08/statement-joint-letter-urgent-appeal-republic-sudan",
+    "now": "https://achpr.au.int/en/news/press-releases/2023-12-31/statement-joint-letter-urgent-appeal-republic-sudan",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3311",
+    "title": "Statement on Joint Letter of Urgent Appeal to the Republic of Senegal",
+    "date": "2024-02-14",
+    "was": "https://achpr.au.int/en/news/press-releases/2026-11-25/statement-joint-letter-urgent-appeal-republic-senegal",
+    "now": "https://achpr.au.int/en/news/press-releases/2024-02-14/statement-joint-letter-urgent-appeal-republic-senegal",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3442",
+    "title": "Press Statement on the occasion of the \"Pan-African Women's Day\"",
+    "date": "2024-07-31",
+    "was": "https://achpr.au.int/en/news/press-releases/2026-07-31/press-statement-occasion-pan-african-womens-day",
+    "now": "https://achpr.au.int/en/news/press-releases/2024-07-31/occasion-pan-african-womens-day",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3447",
+    "title": "International Day of the Victims of Enforced Disappearances",
+    "date": "2024-09-05",
+    "was": "https://achpr.au.int/en/news/statements/2026-08-28/international-day-victims-enforced-disappearances-2026",
+    "now": "https://achpr.au.int/en/news/press-releases/2024-09-05/international-day-victims-enforced-disappearances",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3536",
+    "title": "Press Statement on the Occasion of the \"International Day for the Elimination of Violence Against Women\"",
+    "date": "2024-11-25",
+    "was": "https://achpr.au.int/en/news/press-releases/2025-11-25/international-day-elimination-violence-against-women",
+    "now": "https://achpr.au.int/en/news/press-releases/2024-11-25/international-day-elimination-violence-against-women",
+    "evidence": "the page at the new address carries this record's own text"
+   },
+   {
+    "record": "3738",
+    "title": "STATEMENT BY THE AFRICAN COMMISSION ON HUMAN AND PEOPLES’ RIGHTS ON THE OCCASION OF INTERNATIONAL SAFE ABORTION DAY",
+    "date": "2025-09-28",
+    "was": "https://achpr.au.int/en/news/press-releases/2026-09-28/statement-african-commission-human-and-peoples-rights-occasion",
+    "now": "https://achpr.au.int/en/news/press-releases/2025-09-28/statement-african-commission-human-and-peoples-rights-occasion",
+    "evidence": "the page at the new address carries this record's own text"
+   }
+  ],
+  "unsettled": [
+   {
+    "record": "252",
+    "title": "Opening Statement by the Chairperson of the African Commission on Human and Peoples’ Rights, Hon. Soyata Maiga",
+    "date": "2018-04-27",
+    "address": "https://achpr.au.int/en/news/statements/2019-04-24/opening-statement-chairperson-african-commission-human"
+   },
+   {
+    "record": "262",
+    "title": "Opening Statement, Hon. Solomon Ayele Dersso, Chairperson of the African Commission on Human and Peoples’ Rights",
+    "date": "2020-07-22",
+    "address": "https://achpr.au.int/en/news/statements/2021-11-19/opening-statement-hon-solomon-ayele-dersso-chairperson-african-commiss"
+   },
+   {
+    "record": "424",
+    "title": "State Reporting Guidelines and Principles on Articles 21 And 24 of the African Charter relating to Extractive Industries, Human Rights and the Environment",
+    "date": "2018-10-30",
+    "address": "https://achpr.au.int/en/documents/2018-05-07/state-reporting-guidelines-and-principles-articles-21-and-24-african"
+   },
+   {
+    "record": "448",
+    "title": "State Party reporting guidelines for Economic, Social and Cultural Rights in the African Charter on Human and Peoples’ Rights (Tunis Reporting Guidelines)",
+    "date": "2011-10-24",
+    "address": "https://achpr.au.int/en/documents/2010-05-26/state-party-reporting-guidelines-economic-social-and-cultural-rights"
+   },
+   {
+    "record": "479",
+    "title": "Indicative questions to State Parties in respect of Article 5 of the African Charter",
+    "date": "2019-04-29",
+    "address": "https://achpr.au.int/en/documents/2016-06-10/indicative-questions-state-parties-respect-article-5-african-charter"
+   },
+   {
+    "record": "511",
+    "title": "Recommendations and Resolutions Adopted by the African Commission on Human and Peoples’ Rights, 1988 - 2017",
+    "date": "1900-01-01",
+    "address": "https://achpr.au.int/en/documents/2022-10-24/recommendations-resolutions-adopted-african-commission-human"
+   },
+   {
+    "record": "908",
+    "title": "Guidelines on Freedom of Association and Assembly in Africa",
+    "date": "2017-05-22",
+    "address": "https://achpr.au.int/en/soft-law/guidelines-freedom-association-and-assembly-africa"
+   },
+   {
+    "record": "3137",
+    "title": "Guidelines on Freedom of Association and Assembly in Africa",
+    "date": "2017-09-21",
+    "address": "https://achpr.au.int/en/soft-law/guidelines-freedom-association-and-assembly-africa"
+   },
+   {
+    "record": "928",
+    "title": "Draft Protocol to the African Charter on Human and Peoples’ Rights on the specific aspects of the Right to a Nationality and the Eradication of Statelessness",
+    "date": "2017-05-08",
+    "address": "https://achpr.au.int/en/documents/2017-05-22/draft-protocol-african-charter-nationality-and-eradication-statelessness"
+   },
+   {
+    "record": "1150",
+    "title": "Reine Alapini-Gansou / Special Rapporteur on Human Rights Defenders in Africa",
+    "date": "2022-05-17",
+    "address": "https://achpr.au.int/en/intersession-activity-reports/reine-alapini-gansou-special-rapporteur-human-rights-defenders-0"
+   },
+   {
+    "record": "1644",
+    "title": "Concluding Observations and Recommendations - Mozambique: Initial and Combined Periodic Reports, 1999-2010",
+    "date": "1995-03-22",
+    "address": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-mozambique-initial-and-0"
+   },
+   {
+    "record": "1650",
+    "title": "Concluding Observations and Recommendations - Gabon: Initial and Combined Periodic Reports, 1986-2012",
+    "date": "1994-04-27",
+    "address": "https://achpr.au.int/en/concluding-observation/concluding-observations-and-recommendations-gabon-initial-and-combined"
+   },
+   {
+    "record": "3150",
+    "title": "Guidelines on adhering to human and peoples’ rights under the African Charter in the context of states of emergency or disaster",
+    "date": "2023-05-15",
+    "address": "https://achpr.au.int/en/documents/2023-05-11/guidelines-adhering-human-and-peoples-rights-under-african-charter"
+   },
+   {
+    "record": "3397",
+    "title": "Press release on the Human Rights situation in the Republic of Sudan",
+    "date": "2024-06-07",
+    "address": "https://achpr.au.int/en/news/press-releases/2025-01-17/press-release-human-rights-situation-republic-sudan"
+   },
+   {
+    "record": "3434",
+    "title": "RESOLUTION FOR A JOINT ANALYTICAL STUDY ON CHALLENGES OF LITIGATING THE RIGHTS OF WOMEN AND GIRLS AT THE AU HUMAN RIGHTS ORGANS - ACHPR/Res.594 (LXXX) 2024",
+    "date": "2024-08-12",
+    "address": "https://achpr.au.int/en/adopted-resolutions/achprres594-lxxx-2024-litigating-rights-women-girls-au-human-rights-organs"
+   }
+  ]
  }
 }

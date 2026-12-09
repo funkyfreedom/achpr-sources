@@ -8,10 +8,12 @@ This repository is a safeguard. With it, the site can be rebuilt and corrected w
 
 - `texts/`: one plain-text file per document (4,194), in a folder per document type and named by year and title, for example `texts/soft-law/2014-guidelines-on-the-conditions-of-arrest-police-custody-and-pre-trial-detention-in-africa.txt`. Each file starts with a short header (title, type, dates, states, sessions, links, text status), followed by the text of the web page and the full text of its PDF.
 - `index.csv`: one row per document, with the file path, title, type, the date on the source site, the best-evidence year and why, states, sessions, page and PDF links, Digital Library id, text status, page count and whether text recognition was used.
-- `corrections.json`: every hand-made correction, with its evidence: two session dates, two venue tags, the adoption years of the 33 standards, and the 37 documents whose year differs from the date on achpr.au.int.
+- `corrections.json`: every hand-made correction, with its evidence: two session dates, two venue tags, the adoption years of the 33 standards, the 37 documents whose year differs from the date on achpr.au.int, and the 61 records that carried the address of a namesake page (`page_address_recheck`, 9 December 2026).
 - `sessions.csv`: the Commission's sessions with dates and host state.
 - `activity_report_inventory.csv`: what the activity reports say should exist, checked against what is online.
 - `digital_library_records.json`: the 1,132 records of the ACHPR Digital Library as fetched.
+- `web/`: for the 2,163 documents the Commission published as text on a web page and not as a file, the body of that page as fetched again on 9 December 2026, one small HTML file per record number, with its paragraphs, lists and tables. Each was checked word for word against the live page and against the November text. (The November copies in `texts/` lost their paragraph breaks, and 112 long pages were cut at 15,000 characters; `web/` holds them whole.)
+- `web_pages.csv`: one row per page fetched: record, address, words, language, the result of the checks and whether a View online page is published from it.
 - `pdf_extraction_log.csv`: for each PDF read, its page count, pages read and whether text recognition was used.
 
 ## What is not here
