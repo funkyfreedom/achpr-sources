@@ -1133,5 +1133,276 @@
     "address": "https://achpr.au.int/en/adopted-resolutions/achprres594-lxxx-2024-litigating-rights-women-girls-au-human-rights-organs"
    }
   ]
+ },
+ "text_rescue": {
+  "date": "2026-12-09",
+  "note": "PDFs whose text was poor or missing were downloaded again from achpr.au.int and read page by page. A page keeps its own text layer when that reads as words; otherwise the page image goes through text recognition (Tesseract; English, French or Arabic model by page). Several older scans carried a broken text layer that produced symbols, not words; they are now read from the page images.",
+  "records": [
+   {
+    "record": "141",
+    "title": "46th Activity Report",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2021-01/46thactivityreportachpreng.pdf",
+    "pages": 32,
+    "pages_through_text_recognition": 2,
+    "pages_that_still_read_poorly": [
+     29
+    ],
+    "text_status_was": "missing"
+   },
+   {
+    "record": "155",
+    "title": "Guidelines/Best Practices for virtual meetings on the Zoom platform",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/pt-guidelines-and-best-practices-virtual-meetings.pdf",
+    "pages": 2,
+    "pages_through_text_recognition": 0,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "168",
+    "title": "Final Communiqué of the 26th Extra-Ordinary Session of the African Commission on Human and Peoples’ Rights",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2021-05/finalcommunique26eoseng.pdf",
+    "pages": 4,
+    "pages_through_text_recognition": 0,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "173",
+    "title": "Arab Republic of Egypt: 1st Periodic Report, 1986-1992",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2021-06/staterep1egypt1992eng.pdf",
+    "pages": 54,
+    "pages_through_text_recognition": 17,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "180",
+    "title": "Zimbabwe: 1st Periodic Report, 1986-1991",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2021-06/staterep1zimbabwe1992eng.pdf",
+    "pages": 20,
+    "pages_through_text_recognition": 2,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "434",
+    "title": "Guidelines on the Conditions of Arrest, Police Custody and Pre-Trial Detention in Africa",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2021-09/guidelinesonarrestpolicecustodydetention.pdf",
+    "pages": 131,
+    "pages_through_text_recognition": 33,
+    "pages_that_still_read_poorly": [
+     2,
+     70,
+     71,
+     103
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "713",
+    "title": "SADR: Initial Report and Periodic Reports 1 to 6, 1988-2002",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/staterep1sadr2002eng_1.pdf",
+    "pages": 57,
+    "pages_through_text_recognition": 57,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "726",
+    "title": "Cameroon: 1st Periodic Report, 2001-2003",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/staterep1cameroon2006eng.pdf",
+    "pages": 131,
+    "pages_through_text_recognition": 131,
+    "pages_that_still_read_poorly": [
+     82,
+     88
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "756",
+    "title": "Kenya: Initial Report, 1992-2006",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/staterep1kenya2006eng.pdf",
+    "pages": 49,
+    "pages_through_text_recognition": 49,
+    "pages_that_still_read_poorly": [
+     37
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "912",
+    "title": "Guidelines on the Conditions of Arrest, Police Custody and Pre-Trial Detention in Africa Luanda Guidelines Toolkit",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2024-03/conditionsofarrestpolicecustodytoolkit.pdf",
+    "pages": 126,
+    "pages_through_text_recognition": 14,
+    "pages_that_still_read_poorly": [
+     33,
+     37,
+     39,
+     41,
+     42,
+     43,
+     44,
+     57,
+     59,
+     126
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "915",
+    "title": "Newsletter No 10: Policing and Human Rights in Africa, October 2017",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/10thnewsletterenfrar.pdf",
+    "pages": 38,
+    "pages_through_text_recognition": 1,
+    "pages_that_still_read_poorly": [
+     2
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "916",
+    "title": "Guidelines on the Conditions of Arrest, Police Custody and Pre-Trial Detention in Africa",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/guidelinesarrestpolicecustodydetention.pdf",
+    "pages": 131,
+    "pages_through_text_recognition": 33,
+    "pages_that_still_read_poorly": [
+     2,
+     70,
+     71,
+     103
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "1033",
+    "title": "4th Activity Report",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-08/achpr8and9actrep41991eng.pdf",
+    "pages": 5,
+    "pages_through_text_recognition": 2,
+    "pages_that_still_read_poorly": [
+     4
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "1574",
+    "title": "Agenda of the 4th Ordinary Session of the ACHPR",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-09/achpr4agenda1988eng.pdf",
+    "pages": 2,
+    "pages_through_text_recognition": 1,
+    "pages_that_still_read_poorly": [
+     1
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "1747",
+    "title": "Concluding Observations and Recommendations - Gambia: 2nd Periodic Report, 1994-2018",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-09/concluding-observations-gambia-2nd-1994-2018eng1.pdf",
+    "pages": 26,
+    "pages_through_text_recognition": 26,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "partial"
+   },
+   {
+    "record": "1748",
+    "title": "Preliminary Registration Form for State Parties",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-09/achpr49regformstatesgambia2011eng8.pdf",
+    "pages": 1,
+    "pages_through_text_recognition": 0,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "1996",
+    "title": "Opening Ceremony Programme",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-10/56osopeningceremonyprogrammeeng.pdf",
+    "pages": 1,
+    "pages_through_text_recognition": 0,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "2291",
+    "title": "Sierra Leone: Promotion Mission, 2004",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-10/misreppromosierraleone2004eng.pdf",
+    "pages": 26,
+    "pages_through_text_recognition": 25,
+    "pages_that_still_read_poorly": [
+     24,
+     25,
+     26
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "2399",
+    "title": "Mali: Promotion Mission, 2004",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2022-10/misreppromomali2004eng.pdf",
+    "pages": 25,
+    "pages_through_text_recognition": 25,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   },
+   {
+    "record": "3592",
+    "title": "83rd Ordinary Session [Public]",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2025-04/ngo-invitation-letter-83rdos.pdf",
+    "pages": 6,
+    "pages_through_text_recognition": 6,
+    "pages_that_still_read_poorly": [
+     3
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "3662",
+    "title": "31st Activity Report",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2025-06/achpr50actrep312011eng.pdf",
+    "pages": 29,
+    "pages_through_text_recognition": 18,
+    "pages_that_still_read_poorly": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "text_status_was": "full"
+   },
+   {
+    "record": "3999",
+    "title": "Republic of Zimbabwe: Promotion Mission, 30 March to 2 April 2026",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2026-08/engpromotion-mission-report-zimbabwe_0.pdf",
+    "pages": 59,
+    "pages_through_text_recognition": 1,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "missing"
+   },
+   {
+    "record": "4006",
+    "title": "Mauritius: 11th Periodic Report_2019-2024",
+    "pdf": "https://achpr.au.int/sites/default/files/files/2026-08/pormauritius-11th-periodic-report2019-2024.pdf",
+    "pages": 98,
+    "pages_through_text_recognition": 0,
+    "pages_that_still_read_poorly": [],
+    "text_status_was": "full"
+   }
+  ]
  }
 }
