@@ -15,6 +15,7 @@ This repository is a safeguard. With it, the site can be rebuilt and corrected w
 - `web/`: for the 2,163 documents the Commission published as text on a web page and not as a file, the body of that page as fetched again on 9 December 2026, one small HTML file per record number, with its paragraphs, lists and tables. Each was checked word for word against the live page and against the November text. (The November copies in `texts/` lost their paragraph breaks, and 112 long pages were cut at 15,000 characters; `web/` holds them whole.)
 - `web_pages.csv`: one row per page fetched: record, address, words, language, the result of the checks and whether a View online page is published from it.
 - `word/` and `word_files.csv`: 10 documents the Commission published as Word files, converted on 9 December 2026 to small HTML files with their paragraphs, lists and tables, wording unchanged.
+- `pdf/` and `pdf_structure.csv`: 674 PDFs read again on 10 December 2026 with their layout (lines, type size, bold), one small HTML file per record with headings, paragraphs and the PDF page each block starts on. `pdf_structure.csv` says for every PDF-read record whether this reading is used and how closely it agrees with `texts/`.
 - `pdf_extraction_log.csv`: for each PDF read, its page count, pages read and whether text recognition was used.
 
 ## What is not here
