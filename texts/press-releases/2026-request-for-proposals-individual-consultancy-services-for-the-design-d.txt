@@ -1,0 +1,582 @@
+|     |     |
+| --- | --- |
+| RFP INFORMATION | DETAILS |
+| Procuring Entity | African Commission on Human and Peoples’ Rights (ACHPR) |
+| Solicitation / RFP Reference | ACHPR/RFP/2026 |
+| Date of Issue | 1st December 2026 |
+| Deadline for Submission | 20TH December 2026 |
+| Submission Method by Courier, Email and Hard copies to the address indicated | Email: [achpr.humanresources@africanunion.org](mailto:achpr.humanresources@africanunion.org)<br>Physical Address: <br>African Commission on Human and Peoples Rights (ACHPR)<br>No. 31 Bijilo Annex Lay-out, Kombo North District, Western Region, <br>P. O. Box 673, Banjul, The Gambia |
+| Consultancy Type | Individual Consultant |
+| Duty Station | Remote, with engagement with the ACHPR Secretariat in Banjul, The Gambia, as required |
+| Core Implementation Period | Maximum of three (3) months from contract commencement |
+| Post-Go-Live Support | Twelve (12) months of maintenance and technical support |
+
+[Terms of Reference (ToR)](https://achpr.au.int/sites/default/files/files/2026-12/advert-request-rfp-artdseng.pdf)
+
+ISSUED BY
+
+AFRICAN COMMISSION ON HUMAN AND PEOPLES’ RIGHTS
+
+[Announcements](https://achpr.au.int/en/topics/announcements)
+
+### Trending News
+
+ 
+
+##### [Statement concerning the Joint Letter of Urgent Appeal to the Federal Republic of Nigeria](https://achpr.au.int/en/news/press-releases/2026-12-10/statement-concerning-joint-letter-urgent-appeal-federal-republic-o)
+
+- Dec 10, 2026
+
+ 
+
+##### [Communiqué de presse à l’occasion de la journée internationale des droits de l’homme](https://achpr.au.int/fr/news/communique-de-presse/2026-12-10/communique-de-presse-loccasion-de-la-journee-internationale)
+
+- Dec 10, 2026
+
+ 
+
+##### [Communiqué de presse à l’occasion de la journée internationale des défenseurs des droits de l’Homme](https://achpr.au.int/fr/news/communique-de-presse/2026-12-09/communique-de-presse-loccasion-de-la-journee-internationale)
+
+- Dec 09, 2026
+
+[More Trending](https://achpr.au.int/en/trending)
+
+# REQUEST FOR PROPOSALS
+
+## INDIVIDUAL CONSULTANCY SERVICES
+
+**FOR THE DESIGN, DEVELOPMENT, DEPLOYMENT AND** 
+**OPERATIONALIZATION OF THE** 
+**AFRICAN COMMISSION RECOMMENDATION TRACKING AND** 
+**DOCUMENTATION SYSTEM (ARTDS)**
+
+| RFP INFORMATION | DETAILS |
+| --- | --- |
+| Procuring Entity | African Commission on Human and Peoples' Rights (ACHPR) |
+| Solicitation / RFP Reference | ACHPR/RFP/2026 |
+| Date of Issue | 1st December 2026 |
+| Deadline for Submission | 20TH December 2026 |
+| Submission Method by Courier, Email and Hard copies to the address indicated | Email: achpr.humanresources@africanunion.org Physical Address: African Commission on Human and Peoples Rights (ACHPR) No. 31 Bijilo Annex Lay-out, Kombo North District, Western Region, P. O. Box 673, Banjul, The Gambia |
+| Consultancy Type | Individual Consultant |
+| Duty Station | Remote, with engagement with the ACHPR Secretariat in Banjul, The Gambia, as required |
+| Core Implementation Period | Maximum of three (3) months from contract commencement |
+| Post-Go-Live Support | Twelve (12) months of maintenance and technical support |
+
+##### ISSUED BY AFRICAN COMMISSION ON HUMAN AND PEOPLES’ RIGHTS
+
+---
+
+### SECTION 1. INVITATION TO SUBMIT PROPOSALS
+
+The African Commission on Human and Peoples’ Rights (ACHPR) invites qualified individual consultants to 
+submit proposals for the design, development, configuration, testing, deployment and operationalization of the 
+African Commission Recommendations Tracking and Documentation System (ARTDS), including twelve (12) 
+months of post-Go-Live maintenance and technical support.
+
+The assignment is intended to establish a secure, integrated and user-friendly digital platform that supports the 
+full tracking of ACHPR’s recommendations implementation lifecycle and interoperates with relevant ACHPR 
+digital systems, building on the Enterprise Case Management System (ECMS).
+
+Interested consultants are required to submit a Technical Proposal and a separate Financial Proposal in 
+accordance with the instructions and requirements set out in this RFP.
+
+The complete Terms of Reference (ToR) forms the technical basis of this RFP and is reproduced in substance 
+in Section 5. In the event of any inconsistency, ACHPR shall issue a written clarification or amendment.
+
+### SECTION 2. RFP DATA SHEET AND PROCUREMENT PARTICULARS
+
+| Item | Requirement / Information |
+| --- | --- |
+| Procuring entity | African Commission on Human and Peoples' Rights (ACHPR) |
+| Assignment | Individual Consultancy Services for the Design, Development, Deployment and Operationalization of ARTDS |
+| Selection basis | Consultancy qualification method based on indicated experience, qualifications and affordability. |
+| Consultancy arrangement | Individual Consultant; remote, with engagement with the ACHPR Secretariat in Banjul as required. |
+| Core implementation period | Not more than three (3) months from contract commencement. |
+| Support period | Twelve (12) months following Go-Live. |
+| Proposal language | Any of the African Union approved official working language. |
+| Proposal validity | 30 days |
+| Clarification requests | achpr.humanresources@africanunion.org |
+| Proposal submission deadline | 17;00 hrs GMT; 20th Dec 2026 |
+| Submission address / platform | as indicated above |
+| Financial proposal currency | USD |
+| RFP focal point | ACHPR Procurement Unit |
+
+### SECTION 3. INSTRUCTIONS TO CONSULTANTS
+
+#### 3.1 General instructions
+
+• The RFP is open to individual consultants who meet the minimum qualification and experience 
+requirements in this document.
+
+• The consultant shall review the entire RFP and ToR and shall be responsible for submitting all 
+information requested.
+
+• The proposal shall be prepared specifically for this assignment and shall remain valid for the period 
+stated in the Data Sheet.
+
+**The African Commission on Human and Peoples’ Rights**
+31 Bijilo Annex Layout, Kombo North District, West Coast Region
+**Phone:** (220) 230 4361 Fax: (220) 441 05 04
+**Email:** <u>au-banjul@africa-union.org</u>
+
+---
+
+• The consultant shall bear all costs associated with preparing and submitting the proposal.
+
+• A consultant may request clarification in writing using the contact details and by the deadline stated in 
+the Data Sheet. ACHPR may circulate clarifications or amendments to all prospective consultants.
+
+• Any material change to the approved requirements or scope during implementation shall require prior 
+written approval by ACHPR.
+
+#### 3.2 Submission of proposals
+
+• The consultant shall submit two clearly identified and separate components:
+
+• Technical Proposal – marked “TECHNICAL PROPOSAL – ARTDS CONSULTANCY” and containing 
+no financial information.
+
+• Financial Proposal – marked “FINANCIAL PROPOSAL – ARTDS CONSULTANCY”, showing the total 
+proposed cost and a detailed cost breakdown.
+
+• Both components shall be submitted through the channel specified in the Data Sheet before the stated 
+deadline. Late submissions may be rejected in accordance with the applicable AU procurement rules.
+
+#### 3.3 Technical Proposal contents
+
+• Signed letter of proposal, confirming availability and acceptance of the assignment requirements.
+
+• Understanding of the assignment, including the proposed approach to the ARTDS recommendation 
+lifecycle and the integrated early warning, digital visibility and State/alternative reporting functions.
+
+• Detailed technical methodology and implementation approach, including requirements validation, 
+architecture, development, integration, data migration, security, testing, deployment, training and 
+handover.
+
+• A realistic work plan for completing the core assignment within three (3) months, identifying activities, 
+milestones, deliverables, dependencies and proposed Go-Live date.
+
+• Curriculum Vitae (CV), signed and dated, demonstrating education, relevant experience, technical 
+skills and language/communication capabilities.
+
+• Evidence of at least three (3) full-cycle application development projects, including the consultant’s 
+role, client, dates, scope and reference contact where available. This is mandatory requirement.
+
+• At least two relevant professional references, with contact details.
+
+• Description of proposed quality assurance, cybersecurity, data protection and risk management 
+measures.
+
+• Description of the twelve-month maintenance and support approach, including proposed service-level 
+arrangements, incident escalation and reporting.
+
+• Any assumptions, dependencies or clarifications considered necessary. Any proposed deviation from 
+the ToR must be clearly identified.
+
+#### 3.4 Financial Proposal contents
+
+• A clearly structured price for the complete assignment, with a detailed breakdown by deliverable
+
+• Separate identification of the cost of the twelve (12) months of post-Go-Live maintenance and 
+technical support.
+
+• All professional fees, travel or other reimbursable costs (if applicable), taxes, duties and other charges, 
+clearly identified.
+
+• Currency, payment milestones and any assumptions underlying the price.
+
+• The financial proposal shall cover all activities and deliverables required by the ToR. Any reimbursable 
+travel or other costs must be identified and shall be subject to prior written approval by ACHPR. No 
+additional payment shall be assumed for work necessary to meet the approved scope unless agreed in 
+writing.
+
+---
+
+#### 3.5 Confidentiality and conflict of interest
+
+The consultant shall disclose any actual, potential or perceived conflict of interest. All information received from 
+ACHPR shall be treated as confidential and used solely for the purposes of this assignment. The consultant 
+shall not disclose, retain, reuse or transfer ACHPR data without prior written authorisation.
+
+### SECTION 4. EVALUATION AND SELECTION
+
+Proposals will be evaluated against the requirements of this RFP and the applicable ACHPR procurement 
+rules. The following is an evaluation criteria which might be extended by the evaluation committee as it may 
+find it necessary;
+
+| Evaluation criterion | Maximum points |
+| --- | --- |
+| A. Relevant academic qualifications | 10 |
+| B. Relevant professional experience (minimum seven years) | 20 |
+| C. Evidence of at least three full-cycle application development projects | 35 |
+| D. Technical expertise in required technology stack, systems integration, and data migration | 15 |
+| E. Experience with institutional tracking/case management systems and relevant public or human rights institutions | 5 |
+| G. Understanding, methodology, work plan and deliverable schedule | 10 |
+| H. Maintenance, technical support, training and knowledge-transfer approach | 5 |
+| TOTAL TECHNICAL SCORE | 100 |
+
+The lowest-priced substantially responsive financial proposal may receive priority subject to technical scores 
+and negotiations.
+
+ACHPR reserves the right to seek clarification, verify information, reject proposals that do not meet mandatory 
+requirements, or cancel the process in accordance with its applicable rules.
+
+### SECTION 5. TERMS OF REFERENCE AND TECHNICAL REQUIREMENTS
+
+#### 5.1 Background
+
+The African Commission on Human and Peoples’ Rights (ACHPR) is an Organ of the African Union (AU) 
+established by the African Charter on Human and Peoples’ Rights (the African Charter). The ACHPR’s 
+Secretariat is headquartered in Banjul, The Gambia. It is the oldest and most accessible continental human 
+rights treaty body in Africa.
+
+The ACHPR is mandated to promote and protect human and peoples’ rights in Africa, interpret the African 
+Charter and perform any other tasks which may be entrusted to it by the AU Assembly of Heads of State and 
+Government. In furtherance of its promotional mandate, the ACHPR undertakes sensitization, public 
+mobilization and information dissemination through seminars, symposia, conferences, workshops and 
+missions.
+
+Within the framework of its protection mandate, the ACHPR seeks to ensure the protection of human and 
+peoples’ rights through its communications and human rights complaints-handling procedure, amicable 
+settlement of disputes, referral of cases to the African Court on Human and Peoples’ Rights, State reporting
+
+---
+
+(including consideration of non-governmental organisations’ shadow reports), provisional measures, urgent 
+appeals, and the activities of its Special Rapporteurs, Working Groups and missions.
+
+With regard to the interpretation of the African Charter, the ACHPR is mandated to interpret the provisions of 
+the Charter upon a request by a State Party, an Organ of the AU or an individual.
+
+In carrying out these mandates, the Commission adopts recommendations and follow-up measures through 
+decisions on Communications, Concluding Observations on State Reports, Resolutions, Promotional and Fact-
+Finding Missions, Letters of Urgent Appeal and its Special Mechanisms. Information on the implementation of 
+these recommendations is currently held across different processes and records, limiting systematic 
+monitoring, verification, analysis and institutional reporting.
+
+ACHPR therefore intends to operationalize the African Commission Recommendation Tracking and 
+Documentation System (ARTDS) as a secure digital platform for managing the full recommendation 
+implementation lifecycle—from adoption and registration through assignment, reporting, validation, follow-up, 
+analysis and closure. ARTDS will form an integrated component of the Commission’s digital architecture and 
+build on the Enterprise Case Management System (ECMS).
+
+In alignment with the ACHPR proposal on Enhancing Preventive Human Rights Systems and Multilateral 
+Engagement in Africa, ARTDS shall also provide interoperable functionality for human rights–peace and 
+security early warning, programme-linked digital visibility, and integrated State and alternative reporting. These 
+functions shall complement the recommendation-tracking mandate and operate under approved access, 
+validation and disclosure controls.
+
+#### 5.2 Objective of the assignment
+
+To design, develop, configure, test, deploy and operationalize a secure, integrated and user-friendly ARTDS 
+that strengthens systematic monitoring, documentation, verification, analysis and reporting on implementation 
+of ACHPR recommendations, while ensuring interoperability with relevant ACHPR digital systems.
+
+The solution shall additionally support approved early warning indicators and alerts, programme performance 
+and digital visibility dashboards, and State Party/NHRI reporting workflows, without creating disconnected 
+standalone platforms.
+
+#### 5.3 Scope of work
+
+Working closely with the ACHPR Secretariat and designated users, the consultant shall undertake the following 
+workstreams:
+
+| Workstream | Key requirements |
+| --- | --- |
+| I. Inception and requirements validation | Review the ARTDS Operational Guidelines, existing databases and approved BRS/FRS/SRS; validate business processes, user roles, data fields, workflows and implementation requirements. |
+| II. Solution design and development | Design, develop and deliver a fully functional ARTDS using the ECMS-aligned technology environment, including approved modules, interfaces, workflows, notifications, dashboards, reporting tools, user roles and permissions, APIs, AI-assisted analytics and knowledge-management functionalities, together with complete source code. |
+| III. Recommendation lifecycle management | Configure workflows covering Recommendation Adoption, Registration, Assignment, Reporting, Validation, Analysis, Follow-up and Closure, with status classification, escalation, evidence and audit trails. |
+| IV. Recommendation sources | Enable tracking of recommendations arising from Communications, State reporting/Concluding Observations, Resolutions, Promotional and Fact-Finding Missions, Urgent Appeals and Special Mechanisms. |
+
+---
+
+| V. Data migration and quality assurance | Clean, structure, validate and migrate existing recommendation-tracking records; establish data-quality, validation and reconciliation controls. |
+| --- | --- |
+| VI. Integration and reporting | Integrate ARTDS with relevant ACHPR systems, including ECMS, Session Management System, website, email/authentication services and Power BI, and enable secure API-based interoperability with future AU platforms. Incorporate secure AI-assisted functionality for automated classification and thematic tagging, identification of related or overlapping recommendations, analysis of implementation trends and gaps, intelligent search and retrieval, and generation of draft analytical summaries and management reports, subject to human review and validation. |
+| VII. Security, hosting and continuity | Implement role-based access, audit logs, encryption, secure coding, backups, disaster recovery, monitoring, vulnerability assessment and appropriate production hosting. |
+| VIII. Testing, training and deployment | Conduct functional, integration, performance, security and User Acceptance Testing; train users and administrators; deploy to production; support Go-Live and complete technical handover. |
+| IX. Institutionalization and sustainability | Prepare operational guidance, maintenance arrangements, governance responsibilities, reporting mechanisms, risk controls and recommendations for continuous improvement. |
+| X. Human rights–peace and security early warning mechanism | Configure secure intake and analysis of approved information from communications, urgent appeals, Special Mechanisms, NGO/NHRI submissions and open-source monitoring; implement risk indicators, thematic/geographic trend dashboards, alert-generation and human validation/escalation protocols, and controlled information-sharing interfaces with relevant AU peace and security actors. |
+| XI. ICT and digital visibility support linked to programme delivery | Develop integrated programme and institutional performance dashboards, approved web-publication interfaces and reporting visualisations, with secure interoperability with the ACHPR website and existing digital systems. Support accessibility, transparency and evidence-based communication while separating public information from confidential records. |
+| XII. Integrated State and alternative reporting initiative | Configure State Party periodic-report schedules, due/overdue tracking, report registration and document repositories; provide structured NHRI alternative-report intake linked to relevant State review cycles, validation, comparative analysis, reporting dashboards and follow-up tracking. Enable monitoring of workshops and officials trained where data are provided. |
+
+#### 5.4 Core functional requirements
+
+• Central recommendation register with unique identifiers, source, responsible actors, timelines, status, 
+evidence and complete implementation history.
+
+• Configurable workflows for assignment, reporting, validation, follow-up, escalation and closure.
+
+• State and stakeholder implementation reporting, evidence submission, validation and documentation.
+
+• Automated alerts, reminders, overdue-action flags and escalation notifications.
+
+• Dashboards and analytics showing implementation status, trends, gaps, timelines and performance by 
+recommendation source, State, theme, mechanism and other approved dimensions.
+
+• Search, filtering, exports and generation of periodic and management reports.
+
+• Role-based access for Commissioners, Secretariat users, administrators and other approved user 
+groups.
+
+• Document/evidence repository, audit trail and version history.
+
+• Multilingual capability aligned with ACHPR/AU requirements.
+
+• Secure integration with relevant ACHPR platforms and future systems through REST APIs.
+
+• AI-enabled tools for recommendation categorisation and thematic tagging, semantic search, 
+identification of similar or related recommendations, extraction and summarisation of implementation 
+information, trend and gap analysis, and generation of draft follow-up and analytical reports. AIgenerated outputs must be subject to authorised human review and validation before institutional use.
+
+---
+
+• Secure early warning data intake, configurable risk indicators, validated alerts, escalation records and 
+restricted analytical dashboards, with authorised human review before preventive information-sharing.
+
+• Integrated programme performance dashboards and controlled publication/export of approved nonconfidential results through ACHPR digital channels.
+
+• State Party periodic-report tracking, submission and overdue-status monitoring, and structured receipt, 
+linkage, validation and comparison of NHRI alternative reports for ACHPR review.
+
+#### 5.5 Technical and non-functional requirements
+
+| Area | Requirement |
+| --- | --- |
+| Architecture | ARTDS shall be an integrated extension of the ACHPR digital architecture and not a disconnected stand-alone product. |
+| Technology stack | React 18 with TypeScript; Node.js 20 with Express/REST APIs; Nginx; Docker; Linux (Ubuntu), aligned with the ECMS environment. |
+| Environments | Consultant development environment plus ACHPR staging and production environments. |
+| Security | Role-based access, MFA readiness, encryption in transit/at rest, audit logs, OWASP secure-coding practices, vulnerability assessment and security hardening. |
+| Data protection | Confidentiality, data minimisation, controlled access, retention and secure handling of ACHPR information. |
+| Availability | Automated backups, disaster recovery, monitoring and target minimum 99.5% production uptime during the support period. |
+| Ownership | All source code, databases, APIs, configurations, documentation and ARTDS data shall remain/become the property of ACHPR upon final acceptance. |
+| AI governance and security | AI functionality shall operate within approved ACHPR data-protection, confidentiality and security requirements. Confidential or restricted ACHPR data shall not be used to train public or third-party AI models without prior authorisation. AI outputs shall be traceable, reviewable and subject to human oversight, with safeguards against inaccurate, biased or unsupported outputs. |
+
+#### 5.6 Key deliverables
+
+| No. | Deliverable | Description |
+| --- | --- | --- |
+| 1 | Inception and requirements package | Approved inception report, work plan, validated business processes and requirements. |
+| 2 | Solution design and prototype | System architecture, database design, integration approach and approved UI/UX prototype. The prototype shall demonstrate early warning, digital visibility and State/alternative reporting functions. |
+| 3 | Developed ARTDS | Functional application with approved modules, workflows, dashboards, notifications, APIs and source code. Include validated early warning dashboards and alerts, programme visibility dashboards, and State/NHRI reporting workflows and repositories. |
+| 4 | Data migration and integration | Cleaned/migrated historical records, reconciliation results and tested integrations with agreed ACHPR systems. |
+
+---
+
+| 5 | Testing and UAT | Functional, integration, performance and security testing; issue log; UAT report and sign-off. Test restricted alerts, publication permissions, reporting deadlines and State/alternative report linkage. |
+| --- | --- | --- |
+| 6 | Training and documentation | User/administrator manuals, SOPs, training materials, user training, administrator training and knowledge transfer. Include procedures for risk alert validation, controlled disclosure and State/NHRI reporting workflows. |
+| 7 | Production deployment and Go-Live | Configured production environment, backups/disaster recovery, deployment and approved Go-Live report. |
+| 8 | Handover and final report | Complete source code, database/configuration assets, technical documentation, credentials under ACHPR control and final implementation report. |
+| 9 | Maintenance and support | Twelve (12) months of post-Go-Live corrective, adaptive and preventive maintenance, incident resolution, monitoring, updates and technical support under an agreed SLA. |
+
+#### 5.7 Methodology
+
+Desk review and rapid validation of approved ARTDS requirements and existing implementation records.
+
+Agile/iterative development with short demonstrations and documented ACHPR feedback.
+
+Progressive configuration, integration, data migration and quality assurance.
+
+Functional, integration, performance, security and User Acceptance Testing before Go-Live.
+
+Practical user training, administrator training, knowledge transfer and documented handover.
+
+#### 5.8 Duration and indicative work plan
+
+The core design, development, testing, deployment and operationalization assignment shall not exceed three 
+(3) months from contract commencement. The consultant shall propose a detailed Agile work plan with firm 
+milestones and a Go-Live date. Following Go-Live, the consultant shall provide twelve (12) months of 
+maintenance and technical support.
+
+| Phase | Indicative activity |
+| --- | --- |
+| Phase 1 | Inception, requirements and process validation |
+| Phase 2 | Solution design, prototype and development |
+| Phase 3 | Integration, data migration, testing and security validation |
+| Phase 4 | UAT, training, production deployment, Go-Live and handover |
+| Post-Go-Live | Twelve (12) months maintenance and technical support |
+
+#### 5.9 Qualifications and experience of the individual consultant
+
+• Advanced university degree in Computer Science, Information Systems, Information Technology, 
+Software Engineering, Engineering, Project Management or a closely related field. A relevant first 
+degree with strong demonstrated experience may be considered.
+
+• At least seven (7) years of relevant professional experience in enterprise information systems, digital 
+transformation, software/application development or comparable assignments.
+
+• Demonstrated experience delivering at least three (3) full-cycle application development projects 
+covering requirements, design, development, integration, testing, deployment and handover.
+
+• Strong practical experience with React/TypeScript, Node.js/Express, REST APIs, Docker, Linux, 
+databases and cloud deployment, or demonstrably equivalent experience compatible with the required 
+environment.
+
+---
+
+• Demonstrated experience in systems integration, data migration, cybersecurity, workflow automation, 
+dashboards/analytics and institutional information systems.
+
+• Experience with recommendation/compliance tracking, case management, monitoring systems, human 
+rights institutions, regional/international organisations or public institutions is a strong advantage.
+
+• Strong analytical, communication, documentation, training and stakeholder-engagement skills; ability 
+to work independently and deliver within tight timelines.
+
+• Demonstrated experience integrating AI-enabled capabilities, including natural language processing, 
+semantic search, automated classification, summarisation or AI-assisted analytics into institutional 
+information-management systems, with appropriate data-security and human-oversight safeguards.
+
+#### 5.10 Project governance and reporting
+
+The assignment will be overseen by the ACHPR Secretariat through a designated Project 
+Manager/Focal Point and relevant technical/user representatives. The consultant shall provide concise 
+weekly progress updates, maintain a risk/issue log, demonstrate completed functionality at agreed 
+milestones and submit all contractual deliverables in editable and PDF formats.
+
+The ACHPR shall validate early warning thresholds and information-sharing protocols, approve publicfacing visibility content, and determine reporting workflow rules. Sensitive risk assessments and 
+alternative reports shall remain subject to role-based access, data protection and human verification. 
+The expanded scope shall be confirmed during inception against the three-month core implementation 
+schedule; any material change requires written ACHPR approval.
+
+#### 5.11 Go-Live and final acceptance
+
+• Go-Live shall require completion of the approved core modules, validated data migration, completed 
+integrations, successful testing and UAT, resolution of critical security findings, operational production 
+hosting, trained users, delivery of documentation and source code, and formal ACHPR approval.
+
+• Final acceptance shall follow successful Go-Live and stabilisation, completion of knowledge transfer 
+and handover, confirmation of operational integrations and issuance of the ACHPR Final Acceptance 
+Certificate. The twelve-month maintenance obligation shall continue in accordance with the approved 
+support plan and SLA.
+
+#### 5.12 Maintenance and technical support
+
+• Provide twelve (12) months of post-Go-Live maintenance and technical support.
+
+• Maintain an agreed incident-reporting, escalation and response mechanism with service levels for 
+critical, high, medium and low-priority issues.
+
+• Correct defects, maintain integrations, monitor system availability and backups, apply security updates 
+and support restoration/recovery where required.
+
+• Provide remote support and, where specifically agreed, enhanced standby support during critical 
+ACHPR operational periods.
+
+• Submit brief periodic support reports covering incidents, resolutions, uptime, changes, risks and 
+recommended improvements.
+
+#### 5.13 Institutional support
+
+• Access to approved ARTDS requirements, Operational Guidelines, relevant policies, existing 
+databases and authorised technical information.
+
+• Access to relevant ACHPR staff, user representatives and decision-makers for requirements 
+validation, testing and approvals.
+
+---
+
+• Controlled access to relevant staging/production environments and systems required for approved 
+integration and migration.
+
+• Timely review and feedback on agreed deliverables.
+
+### SECTION 6. CONTRACT MANAGEMENT AND PAYMENT
+
+#### 6.1 Contract management
+
+The consultant shall report to the designated ACHPR Project Manager/Focal Point and work with relevant 
+technical and user representatives. Deliverables shall be reviewed and accepted by ACHPR. The consultant 
+shall provide weekly progress updates, maintain a risk and issue log, and demonstrate completed functionality 
+at agreed milestones.
+
+#### 6.2 Payment arrangements
+
+The consultant shall propose a deliverable-linked payment schedule in the Financial Proposal. Payments shall 
+be made against deliverables accepted in writing by ACHPR and in accordance with the final contract. The 
+proposed schedule shall separately identify the twelve-month support component.
+
+| Milestone (indicative; subject to contract) | Evidence for payment |
+| --- | --- |
+| Inception and requirements package | Written approval of the inception report, work plan and validated requirements. |
+| Solution design and prototype | Written approval of architecture, database design, integration approach and prototype. |
+| Developed ARTDS; migration and integration | Demonstration and acceptance of functional system, migration results and agreed integrations. |
+| Testing, training, deployment and handover | Approved UAT, Go-Live, training records, documentation, source code and final handover. |
+| Post-Go-Live support | Payment, if applicable, against agreed periodic support milestones and SLA performance. |
+
+The above is an indicative structure only. The final payment schedule, amounts, percentages, invoicing 
+requirements, tax treatment and any retention shall be agreed and recorded in the contract.
+
+### SECTION 7. PROPOSAL SUBMISSION CHECKLIST
+
+• Signed proposal submission letter.
+
+• Technical Proposal,
+
+• Financial Proposal,
+
+• Signed and dated CV.
+
+• Copies of relevant academic qualifications.
+
+• Evidence of at least three full-cycle application development assignments.
+
+• References and contact details, where available.
+
+• Proposed three-month work plan and milestone schedule.
+
+• Proposed twelve-month maintenance and support approach.
+
+• Conflict-of-interest disclosure and confirmation of availability.
+
+Consultants are responsible for ensuring that their proposals are received through the specified channel before 
+the deadline. ACHPR will not be responsible for transmission delays, incomplete submissions or submissions 
+sent to an incorrect address.
+
+---
+
+### ANNEX 1. CONSULTANT’S PROPOSAL SUBMISSION FORM
+
+To: African Commission on Human and Peoples’ Rights (ACHPR)
+
+RFP Reference: [Insert]
+
+Assignment: Individual Consultancy Services for ARTDS
+
+I, the undersigned, submit this proposal for the assignment identified above. I confirm that:
+
+I have examined the RFP and its requirements and understand the scope of the assignment.
+
+The information provided in my proposal and supporting documents is true and accurate to the best of my 
+knowledge.
+
+I am available to undertake the assignment within the proposed implementation period.
+
+I have disclosed any actual, potential or perceived conflict of interest.
+
+I agree to comply with ACHPR confidentiality, data protection, security and intellectual property requirements.
+
+My proposal shall remain valid for the period specified in the RFP Data Sheet.
+
+Name of Consultant: ______________________________________________
+
+Signature: ______________________________    Date: __________________
+
+Email: __________________________________    Telephone: ______________
+
+**ANNEX 2. PROPOSED FINANCIAL PROPOSAL TEMPLATE**
+
+| Cost component | Description / basis | Amount | Currency |
+| --- | --- | --- | --- |
+| Professional fees – Phase 1 | Inception and requirements validation |  |  |
+| Professional fees – Phase 2 | Solution design, prototype and development |  |  |
+| Professional fees – Phase 3 | Integration, data migration, testing and security validation |  |  |
+| Professional fees – Phase 4 | UAT, training, deployment, Go-Live and handover |  |  |
+| Post-Go-Live support | Twelve (12) months maintenance and technical support |  |  |
+| Other costs (itemise) | Only where applicable and justified |  |  |
+| Taxes and duties | Show separately |  |  |
+| <u>TOTAL PROPOSED PRICE</u> |  |  |  |
+
+The consultant shall provide sufficient detail to explain the basis of the proposed price. The Financial Proposal 
+must cover the complete scope of services and all deliverables.
