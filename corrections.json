@@ -1432,5 +1432,98 @@
     "text_status_was": "full"
    }
   ]
- }
+ },
+ "caselaw_outcomes": [
+  {
+   "num": "54/91",
+   "listed_as": [
+    "Ruled inadmissible"
+   ],
+   "corrected_to": [
+    "Decided on merits"
+   ],
+   "violations": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16,
+    18,
+    26
+   ],
+   "sentence": "Declares that, during the period 1989-1992.{0,400}?and 26\\.",
+   "evidence": "Malawi Africa Association and others v. Mauritania (2000): the operative part finds grave or massive violations. The Digital Library holds two records with different outcomes; the text of the decision settles it (audit of 6 December 2026)."
+  },
+  {
+   "num": "709/19",
+   "listed_as": [
+    "Decided on merits",
+    "Ruled inadmissible"
+   ],
+   "corrected_to": [
+    "Decided on merits"
+   ],
+   "violations": [],
+   "sentence": null,
+   "evidence": "Bemba Gombo v. DRC: decided on the merits, no violation found (audit of 6 December 2026)."
+  },
+  {
+   "num": "626/16",
+   "listed_as": [
+    "Decided on merits",
+    "Strike out"
+   ],
+   "corrected_to": [
+    "Decided on merits"
+   ],
+   "violations": [
+    1,
+    2,
+    3,
+    7,
+    14
+   ],
+   "sentence": "Les ?articles ?1, ?2, ?3, ?7\\(1\\) ?a ?et ?14 ont été violés",
+   "evidence": "Ndikum v. Cameroon: decided on the merits, violations found (audit of 6 December 2026)."
+  },
+  {
+   "num": "419/12",
+   "listed_as": [
+    "Decided on merits",
+    "Strike out"
+   ],
+   "corrected_to": [
+    "Decided on merits"
+   ],
+   "violations": [
+    22
+   ],
+   "sentence": "Finds that the Respondent State violated Article 22\\(1\\) of the African Charter in respect of the Kuraz Sugar Project\\.",
+   "evidence": "Indigenous Peoples of the Lower Omo v. Ethiopia: decided on the merits, violation found (audit of 6 December 2026)."
+  }
+ ],
+ "caselaw_states": [
+  {
+   "nums": [
+    "259/02",
+    "278/03",
+    "302/05",
+    "325/06",
+    "408/11",
+    "457/13",
+    "655/17",
+    "660/17",
+    "709/19"
+   ],
+   "listed_as": "Republic of the Congo",
+   "corrected_to": "Democratic Republic of the Congo",
+   "evidence": "Titles say \"Democratic Republic of Congo\" (or the French form) without \"the\"; each checked against its title and text on 6 December 2026."
+  }
+ ]
 }
